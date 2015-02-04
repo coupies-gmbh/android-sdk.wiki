@@ -18,8 +18,9 @@
 	CoupiesFrameworkSource/coupies-framework_lib/build/outputs/aar/
 	
 	3. ./gradlew uploadArchives <br/>
-	--> generate 	maven-metadata.xml, <br/>
-			coupies-framework_lib-<version>.pom and <br/>
-			coupies-framework_lib-<version>.aar in: <br/><br/>
+	--> generate 	
+maven-metadata.xml, <br/>
+coupies-framework_lib-<version>.pom and <br/>
+coupies-framework_lib-<version>.aar in:
 	
 	CoupiesFrameworkMaven/de/coupies/android/coupies-framework_lib/<version>
