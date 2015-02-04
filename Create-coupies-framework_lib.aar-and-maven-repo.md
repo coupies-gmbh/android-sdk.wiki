@@ -12,14 +12,14 @@
 	1. ./gradlew clean <br/>
 	--> clean the project
 	
-	2. ./gradlew aR <br/>	
+	2. ./gradlew aR	
 	--> creates the coupies-framework_lib_release.aar in:
 	
 	CoupiesFrameworkSource/coupies-framework_lib/build/outputs/aar/
 	
-	3. ./gradlew uploadArchives\n
-	--> generate 	maven-metadata.xml,\n
-			coupies-framework_lib-<version>.pom and\n
-			coupies-framework_lib-<version>.aar in:\n\n
+	3. ./gradlew uploadArchives <br/>
+	--> generate 	maven-metadata.xml, <br/>
+			coupies-framework_lib-<version>.pom and <br/>
+			coupies-framework_lib-<version>.aar in: <br/><br/>
 	
 	CoupiesFrameworkMaven/de/coupies/android/coupies-framework_lib/<version>
