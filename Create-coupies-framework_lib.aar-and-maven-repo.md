@@ -2,17 +2,17 @@
 
 1. Open CoupiesFrameworkSource project in Android Studio
 
-2. Increase the version number of the parameter "pom.version" in coupies-framework_lib.gradle:
+2. Increase the version number of the parameter "pom.version" in coupies-framework_lib.gradle: <br/>
 	
 	CoupiesFrameworkSource/coupies-framework_lib/coupies-framework_lib.gradle
 
 3. Open the terminal perspective in Android Studio
 
 4. Run the following 3 commands:
-	1. ./gradlew clean\n
+	1. ./gradlew clean <br/>
 	--> clean the project
 	
-	2. ./gradlew aR\n	
+	2. ./gradlew aR <br/>	
 	--> creates the coupies-framework_lib_release.aar in:
 	
 	CoupiesFrameworkSource/coupies-framework_lib/build/outputs/aar/
