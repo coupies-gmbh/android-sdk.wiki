@@ -12,7 +12,7 @@
 	1. ./gradlew clean <br/>
 	--> clean the project
 	
-	2. ./gradlew aR	
+	2. ./gradlew aR	<br/>
 	--> creates the coupies-framework_lib_release.aar in:
 	
 	CoupiesFrameworkSource/coupies-framework_lib/build/outputs/aar/
